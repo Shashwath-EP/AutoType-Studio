@@ -1,0 +1,17 @@
+{
+  "theme": "dark",
+  "typing_mode": "natural",
+  "active_profile": "Average Typist",
+  "wpm": 65,
+  "countdown_seconds": 3,
+  "target_window_protection": true,
+  "unicode_sendinput_fallback": true,
+  "save_session_history": false,
+  "window_geometry": "1160x780",
+  "hotkeys": {
+    "start_resume": "f6",
+    "pause": "f7",
+    "stop": "f8",
+    "toggle_window": "f9"
+  }
+}

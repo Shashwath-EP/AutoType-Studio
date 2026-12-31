@@ -1,0 +1,1 @@
+"""AutoType Studio utility package."""

@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Build / Packaging
+build/
+dist/
+*.spec.bak
+
+# Local runtime data & logs
+data/*.db
+data/*.log
+data/user_config.json
+data/user_profiles.json
+logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,1 @@
+"""AutoType Studio core package."""
